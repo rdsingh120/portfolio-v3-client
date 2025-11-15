@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --dark-mode-bg-color: #000;
+  --dark-mode-text-color: #8a8a8a;
+  --backgroundColor: #fafafa;
+  --textColor: #474747;
+  --dark-mode-transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+
+.dark-theme {
+  --textColor: var(--dark-mode-text-color);
+  --backgroundColor: var(--dark-mode-bg-color);
+}
+
+body {
+  background: var(--backgroundColor);
+  color: var(--textColor);
+  transition: var(--dark-mode-transition);
+}
